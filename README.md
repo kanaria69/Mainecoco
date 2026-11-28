@@ -1,1 +1,1 @@
-## What is bread's favorite number?  Leaven.
+## Why do cows wear bells? Because their horns don't work.
