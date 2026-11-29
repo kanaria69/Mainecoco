@@ -1,1 +1,1 @@
-## Did you hear about the Mexican train killer? He had loco motives
+## I just wrote a book on reverse psychology. Do not read it!
