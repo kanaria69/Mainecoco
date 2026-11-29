@@ -1,1 +1,1 @@
-## Why do cows wear bells? Because their horns don't work.
+## What is a tornado's favorite game to play? Twister!
