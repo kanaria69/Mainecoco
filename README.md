@@ -1,1 +1,1 @@
-## No matter how kind you are, German children are kinder.
+## Is the pool safe for diving? It deep ends.
