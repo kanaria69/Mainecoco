@@ -1,3 +1,1 @@
-## Never Trust Someone With Graph Paper...
-## 
-## They're always plotting something.
+## Why can't your nose be 12 inches long? Because then it'd be a foot!
