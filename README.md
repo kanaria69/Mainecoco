@@ -1,1 +1,3 @@
-## ‘Put the cat out’ … ‘I didn’t realize it was on fire
+## Never Trust Someone With Graph Paper...
+## 
+## They're always plotting something.
