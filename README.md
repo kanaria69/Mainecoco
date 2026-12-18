@@ -1,1 +1,1 @@
-## Why can't your nose be 12 inches long? Because then it'd be a foot!
+## I cut my finger cutting cheese. I know it may be a cheesy story but I feel grate now.
