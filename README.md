@@ -1,1 +1,1 @@
-## Why was the big cat disqualified from the race? Because it was a cheetah.
+## Why can't your nose be 12 inches long? Because then it'd be a foot!
