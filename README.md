@@ -1,1 +1,1 @@
-## I cut my finger cutting cheese. I know it may be a cheesy story but I feel grate now.
+## My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.
