@@ -1,1 +1,1 @@
-## I boiled a funny bone last night and had a laughing stock
+## Egyptians claimed to invent the guitar, but they were such lyres.﻿
