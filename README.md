@@ -1,1 +1,1 @@
-## Some people eat light bulbs. They say it's a nice light snack.
+## What did the ocean say to the shore? Nothing, it just waved.
