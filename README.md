@@ -1,1 +1,3 @@
-## Why did the kid cross the playground? To get to the other slide.
+## Why do pumpkins sit on people’s porches?
+## 
+## They have no hands to knock on the door.
