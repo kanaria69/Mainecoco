@@ -1,1 +1,1 @@
-## What do you get hanging from Apple trees? Sore arms.
+## How do you make a 'one' disappear? You add a 'g' and it's 'gone'
