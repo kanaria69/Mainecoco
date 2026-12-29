@@ -1,1 +1,1 @@
-## Bought a new jacket suit the other day and it burst into flames. Well, it was a blazer
+## People are shocked to discover I have a police record but I love their greatest hits!
