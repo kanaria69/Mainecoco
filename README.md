@@ -1,1 +1,1 @@
-## What did the fish say when it swam into a wall? Damn!
+## Why did the burglar hang his mugshot on the wall? To prove that he was framed!
