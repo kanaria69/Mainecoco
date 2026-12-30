@@ -1,1 +1,1 @@
-## Me and my mates are in a band called Duvet. We're a cover band.
+## The urge to sing the Lion King song is just a whim away.
