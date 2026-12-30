@@ -1,1 +1,1 @@
-## The urge to sing the Lion King song is just a whim away.
+## What did the fish say when it swam into a wall? Damn!
