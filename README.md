@@ -1,1 +1,1 @@
-## I considered building the patio by myself. But I didn't have the stones.
+## It's difficult to say what my wife does, she sells sea shells by the sea shore.
